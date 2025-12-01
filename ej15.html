@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 15</title>
+</head>
+<body>
+    <h1>Validar formato de fecha</h1>
+    
+    <input type="text" id="fecha" placeholder="Ingresa fecha (dd/mm/yyyy)">
+    <button onclick="validarFecha()">Validar Fecha</button>
+    
+    <div id="resultado"></div>
+    
+    <h3>Ejemplos para probar:</h3>
+    <ul>
+        <li>25/12/2023 (válida)</li>
+        <li>31/02/2023 (inválida - febrero no tiene 31 días)</li>
+        <li>15/13/2023 (inválida - mes incorrecto)</li>
+        <li>5/5/2023 (inválida - debe tener 2 dígitos)</li>
+        <li>25-12-2023 (inválida - formato incorrecto)</li>
+    </ul>
+    
+    <script src="ej15.js"></script>
+</body>
+</html>
